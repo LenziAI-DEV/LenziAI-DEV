@@ -3,7 +3,7 @@
 Construo **agentes de IA e automações que rodam de verdade**: sistemas em que o modelo propõe, uma regra ou uma pessoa decide, e tudo fica registrado.
 
 - 🤖 **Agentes com LLMs:** contratos tipados, prompts versionados, function calling, fallback entre provedores e teto de custo
-- 🔗 **Integrações:** Google Drive, WhatsApp (Chatwoot), LinkedIn API, Hotmart e n8n
+- 🔗 **Integrações:** Google Drive, WhatsApp, LinkedIn API, Hotmart n8n, e muito mais!
 - 📊 **Dados:** Python, pandas e DuckDB, sempre terminando numa decisão
 
 ### Projetos em destaque
